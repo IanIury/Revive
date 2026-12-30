@@ -20,3 +20,8 @@ hs_err_pid*
 
 # Common working directory
 run
+
+# Local internal/storefront docs
+docs/CODE_AND_API_AUDIT.md
+docs/CURSEFORGE.md
+docs/RESEARCH_AND_IMPROVEMENTS.md

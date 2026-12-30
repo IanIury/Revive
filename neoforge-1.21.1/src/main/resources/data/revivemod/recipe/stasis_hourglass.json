@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "GCG",
+    " S ",
+    "GCG"
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "C": { "item": "minecraft:glass" },
+    "S": { "item": "minecraft:amethyst_shard" }
+  },
+  "result": {
+    "id": "revivemod:stasis_hourglass",
+    "count": 1
+  }
+}

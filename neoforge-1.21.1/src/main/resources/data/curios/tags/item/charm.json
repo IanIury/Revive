@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "revivemod:stasis_hourglass",
+    "revivemod:last_breath_charm",
+    "revivemod:medic_insignia",
+    "revivemod:willpower_talisman",
+    "revivemod:dog_tag"
+  ]
+}

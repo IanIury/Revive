@@ -1,0 +1,52 @@
+{
+  "player.fall_impact": {
+    "subtitle": "revivemod.subtitle.fall_impact",
+    "sounds": [
+      { "name": "minecraft:damage/fallbig", "volume": 0.65, "pitch": 0.82 }
+    ]
+  },
+  "player.turn_over": {
+    "subtitle": "revivemod.subtitle.turn_over",
+    "sounds": [
+      { "name": "minecraft:item/armor/equip_leather1", "volume": 0.45, "pitch": 0.85 },
+      { "name": "minecraft:item/armor/equip_leather2", "volume": 0.45, "pitch": 0.85 }
+    ]
+  },
+  "player.back_crawl": {
+    "subtitle": "revivemod.subtitle.back_crawl",
+    "sounds": [
+      { "name": "minecraft:step/gravel1", "volume": 0.28, "pitch": 0.72 },
+      { "name": "minecraft:step/gravel2", "volume": 0.28, "pitch": 0.72 }
+    ]
+  },
+  "revive.checkpoint_half": {
+    "subtitle": "revivemod.subtitle.checkpoint_half",
+    "sounds": [
+      { "name": "minecraft:item/armor/equip_generic1", "volume": 0.55, "pitch": 1.12 }
+    ]
+  },
+  "stage.worsen_medium": {
+    "subtitle": "revivemod.subtitle.worsen_medium",
+    "sounds": [
+      { "name": "minecraft:damage/hit1", "volume": 0.60, "pitch": 0.68 }
+    ]
+  },
+  "stage.worsen_severe": {
+    "subtitle": "revivemod.subtitle.worsen_severe",
+    "sounds": [
+      { "type": "event", "name": "minecraft:entity.warden.heartbeat", "volume": 0.80, "pitch": 0.70 }
+    ]
+  },
+  "revive.complete": {
+    "subtitle": "revivemod.subtitle.revive_complete",
+    "sounds": [
+      { "name": "minecraft:random/breath", "volume": 0.50, "pitch": 0.95 }
+    ]
+  },
+  "player.heartbeat": {
+    "subtitle": "revivemod.subtitle.heartbeat",
+    "sounds": [
+      { "type": "event", "name": "minecraft:entity.warden.heartbeat", "volume": 0.55, "pitch": 0.85 }
+    ]
+  }
+}

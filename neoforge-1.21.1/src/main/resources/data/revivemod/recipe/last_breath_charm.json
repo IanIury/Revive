@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " N ",
+    "GAG",
+    " G "
+  ],
+  "key": {
+    "N": { "item": "minecraft:chain" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "A": { "item": "minecraft:golden_apple" }
+  },
+  "result": {
+    "id": "revivemod:last_breath_charm",
+    "count": 1
+  }
+}

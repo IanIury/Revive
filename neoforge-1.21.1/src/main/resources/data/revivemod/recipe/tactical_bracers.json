@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "LIL",
+    "I I",
+    "LFL"
+  ],
+  "key": {
+    "L": { "item": "minecraft:leather" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "F": { "item": "minecraft:feather" }
+  },
+  "result": {
+    "id": "revivemod:tactical_bracers",
+    "count": 1
+  }
+}

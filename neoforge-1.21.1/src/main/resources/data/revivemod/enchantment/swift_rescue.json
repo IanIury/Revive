@@ -1,0 +1,35 @@
+{
+  "description": {
+    "translate": "enchantment.revivemod.swift_rescue"
+  },
+  "supported_items": "#revivemod:enchantable/swift_rescue",
+  "weight": 5,
+  "max_level": 2,
+  "min_cost": {
+    "base": 14,
+    "per_level_above_first": 14
+  },
+  "max_cost": {
+    "base": 44,
+    "per_level_above_first": 14
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "chest",
+    "feet"
+  ],
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "id": "revivemod:enchantment.swift_rescue",
+        "attribute": "revivemod:revive_speed_multiplier",
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 0.15,
+          "per_level_above_first": 0.15
+        },
+        "operation": "add_value"
+      }
+    ]
+  }
+}

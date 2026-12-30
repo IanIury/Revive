@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "org.ian.revivemod.neoforge.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "EntityMixin",
+    "LivingEntityPushMixin",
+    "LivingEntitySwimAccessor",
+    "ServerPlayerDeathMessageMixin"
+  ],
+  "client": [
+    "CameraMixin",
+    "ChannelAudioMixin",
+    "PlayerRendererMixin",
+    "PlayerModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

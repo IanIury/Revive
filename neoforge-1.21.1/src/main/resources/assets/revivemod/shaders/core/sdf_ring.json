@@ -1,0 +1,16 @@
+{
+  "vertex": "revivemod:sdf_ring",
+  "fragment": "revivemod:sdf_ring",
+  "samplers": [],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "ColorModulator", "type": "float", "count": 4, "values": [ 1.0, 1.0, 1.0, 1.0 ] },
+    { "name": "uProgress", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "uThickness", "type": "float", "count": 1, "values": [ 0.16 ] },
+    { "name": "uTrackColor", "type": "float", "count": 4, "values": [ 0.12, 0.16, 0.23, 0.55 ] },
+    { "name": "uBgColor", "type": "float", "count": 4, "values": [ 0.06, 0.08, 0.11, 0.88 ] },
+    { "name": "uMarkerPos", "type": "float", "count": 1, "values": [ -1.0 ] },
+    { "name": "uMarkerColor", "type": "float", "count": 4, "values": [ 0.97, 0.98, 0.99, 0.92 ] }
+  ]
+}
